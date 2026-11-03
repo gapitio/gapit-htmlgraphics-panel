@@ -22,7 +22,7 @@ jobs:
           package_json_file: website/package.json
       - uses: actions/setup-node@v7
         with:
-          node-version: 22
+          node-version-file: website/.nvmrc
           cache: pnpm
 
       - name: Install dependencies
