@@ -9,11 +9,15 @@ const config: Config = {
   url: 'https://gapit-htmlgraphics-panel.gapit.io/',
   baseUrl: '/',
   onBrokenLinks: 'throw',
-  onBrokenMarkdownLinks: 'warn',
   favicon: 'favicon.ico',
   organizationName: 'gapitio',
   projectName: 'gapit-htmlgraphics-panel',
   trailingSlash: true,
+
+  // Future flags, see https://docusaurus.io/docs/api/docusaurus-config#future
+  future: {
+    v4: true, // Improve compatibility with the upcoming Docusaurus v4
+  },
 
   i18n: {
     defaultLocale: 'en',
