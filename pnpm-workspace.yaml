@@ -8,3 +8,5 @@ publicHoistPattern:
   - '*prettier*'
   - '@types/*'
   - '*terser-webpack-plugin*'
+
+blockExoticSubdeps: false

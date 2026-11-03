@@ -18,7 +18,7 @@
     "lint": "eslint --cache .",
     "lint:fix": "pnpm run lint --fix && prettier --write --list-different .",
     "server": "docker compose up --build",
-    "sign": "npx --yes @grafana/sign-plugin@latest",
+    "sign": "sign-plugin",
     "test": "jest --watch --onlyChanged",
     "test:ci": "jest --passWithNoTests --maxWorkers 4",
     "typecheck": "tsc --noEmit"
@@ -38,6 +38,7 @@
   },
   "devDependencies": {
     "@grafana/eslint-config": "^8.2.0",
+    "@grafana/sign-plugin": "^3.3.3",
     "@grafana/tsconfig": "^2.0.1",
     "@stylistic/eslint-plugin-ts": "^2.13.0",
     "@swc/core": "^1.15.0",
