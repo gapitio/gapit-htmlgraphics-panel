@@ -10,10 +10,11 @@
     "type": "git",
     "url": "https://github.com/gapitio/gapit-htmlgraphics-panel.git"
   },
-  "license": "MIT",
+  "license": "Apache-2.0",
   "author": "Gapit",
   "scripts": {
-    "build": "webpack -c ./webpack.config.ts --env production",
+    "build": "webpack -c ./webpack.config.ts --env production && pnpm run build:sbom",
+    "build:sbom": "pnpm sbom --sbom-format cyclonedx --sbom-spec-version 1.7 --sbom-type application --prod --out dist/gapit-htmlgraphics-panel.cdx.json",
     "dev": "webpack -w -c ./webpack.config.ts --env development",
     "lint": "eslint --cache .",
     "lint:fix": "pnpm run lint --fix && prettier --write --list-different .",
@@ -69,6 +70,7 @@
     "imports-loader": "^5.0.0",
     "jest": "^29.7.0",
     "jest-environment-jsdom": "^29.7.0",
+    "licensee": "^12.0.2",
     "prettier": "^2.8.8",
     "replace-in-file-webpack-plugin": "^1.0.6",
     "sass": "1.63.2",

@@ -1,0 +1,22 @@
+{
+  "licenses": {
+    "spdx": [
+      "Apache-2.0",
+      "MIT",
+      "ISC",
+      "BSD-3-Clause",
+      "Unicode-3.0",
+      "BSD-2-Clause",
+      "0BSD",
+      "CC0-1.0",
+      "Unlicense",
+      "Zlib",
+      "Python-2.0"
+    ]
+  },
+  "packages": {
+    "fast-shallow-equal": "1.0.0",
+    "get-document": "1.0.0",
+    "react-universal-interface": "0.6.2"
+  }
+}
